@@ -1,5 +1,5 @@
 Welcome to the catspeak-lang wiki!
 
- - [Language Specification](./Language-Specification)
- - [Library Documentation](./Library-Documentation)
  - [Getting Started](./Getting-Started)
+ - [Library Documentation](./Library-Documentation)
+ - [Language Specification](./Language-Specification)
