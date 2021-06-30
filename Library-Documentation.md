@@ -123,7 +123,7 @@ Enables access to instance variables for this session.
 
 ### `catspeak_session_enable_implicit_return(session_id, enable)`
 
-Enables implicit returns for this session.
+Enables implicit returns for this session. This makes the final expression statement be return value of the Catspeak script, if no explicit `return` statement is used.
 
 | Name | Type | Description |
 |:--- |:--- |:--- |
