@@ -26,6 +26,17 @@ The following snippet shows a simple expression that performs an arithmetic calc
 
 However, there are a few significant differences between Catspeak and GML. The following sections outline these differences.
 
+## Grouping Expressions
+
+Both GML and Catspeak have parenthesis to group expressions and/or clarify their precedence. However, Catspeak has an additional grouping operator that does not require a closing symbol; this simply uses a colon that as a prefix for the expression to group: `(1 + 2)` is equivalent to `: 1 + 2`. This is useful in situations where expressions are heavily nested to the right:
+```text
+1 * (1 + 1 * (1 + 1))
+```
+can be simplified to
+```text
+1 * : 1 + 1 * : 1 + 1
+```
+
 ## Variables
 
 There is one slight difference between variables in Catspeak and GML: variables are allowed to use apostrophes as a valid identifier. This makes it possible to have variables such as `x'` or `isn't`. This is mainly useful in situations where variables may share the same name.
@@ -86,7 +97,7 @@ mean (1 + 3) 12 (-9)
 
 ## Operators
 
-Operators follow the same precedence rules as GML. Custom operators can be user-defined and called just like functions.
+Operators follow the same precedence rules as GML. Custom operators can be user-defined and called just like functions. The precedence of these custom operators is determined by its first character; for instance, an operator `>>=` will have the same precedence as the `>` operator.
 
 # Statements
 
@@ -118,16 +129,44 @@ array.[3] = 12
 
 ## Conditional Statements
 
-TODO
+Conditional statements start with the `if` keyword followed by an expression and a block:
+
+```text
+if (a > b) {
+  -- a is greater than b
+}
+```
+
+Just like GML, the `else` clause can be added in order to execute code if a condition is false:
+
+```text
+if (a > b) {
+  -- a is greater than b
+} else {
+  -- a is not greater than b
+}```
 
 ## Loops
 
-TODO
+Catspeak only has one type of loop: the while-loop. While-loops resemble if statements, except they start with the `while` keyword:
+```text
+while (a > b) {
+  a = a - 1
+}
+```
 
 ## Print Statements
 
-TODO
+Print statements are one of the simplest statements. They consist of the keyword `print` followed by a single expression:
+```text
+print "secret message"
+```
+
+The print statement will output a message to GameMaker console window.
 
 ## Return Statements
 
-TODO
+Return statements end the processing of the program and return a result. They consist of the keyword `return` followed by a single expression:
+```text
+return 123
+```
