@@ -1,0 +1,167 @@
+This page features on-line documentation for all public Catspeak functions.
+
+***
+
+### `catspeak_update(frame_start)`
+
+Updates the catspeak manager if there is time remaining in the current frame.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| frame_time    | real | The time (in microseconds) when the current frame started |
+
+***
+
+### `catspeak_set_error_script(script_id_or_method)`
+
+Sets the error handler for Catspeak errors.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| script_id_or_method | method | The ID of the script to call upon encountering an error |
+
+***
+
+### `catspeak_set_max_iterations(iteration_count)`
+
+Sets the maximum number of iterations a Catspeak process can perform before being stopped.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| iteration_count | real | The number of maximum number of iterations to perform. Use `-1` for unlimited |
+
+***
+
+### `catspeak_set_frame_allocation(amount)`
+
+Sets the maximum percentage of a game frame to spend processing.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| amount | real | The percentage in the range 0-1 (0.5 = 50%) |
+
+***
+
+### `catspeak_set_frame_threshold(amount)`
+
+Sets the threshold (as a percentage) for processing in the current frame. Processing will never continue beyond this point.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| amount | real | The percentage in the range 0-1 (0.5 = 50%) |
+
+***
+
+### `catspeak_session_create()`
+
+Creates a new Catspeak session and returns its ID.
+
+***
+
+### `catspeak_session_destroy(session_id)`
+
+Destroys an existing catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to destroy |
+
+***
+
+### `catspeak_session_set_source(session_id, src)`
+
+Destroys an existing catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| src | string | The source code to compile and evaluate |
+
+***
+
+### `catspeak_session_enable_global_access(session_id, enable)`
+
+Enables access to global variables for this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| enable | bool | Whether to enable this option |
+
+***
+
+### `catspeak_session_enable_instance_access(session_id, enable)`
+
+Enables access to instance variables for this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| enable | bool | Whether to enable this option |
+
+***
+
+### `catspeak_session_enable_implicit_return(session_id, enable)`
+
+Enables implicit returns for this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| enable | bool | Whether to enable this option |
+
+***
+
+### `catspeak_session_enable_shared_workspace(session_id, enable)`
+
+Makes all processes of this session use the same workspace.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| enable | bool | Whether to enable this option |
+
+***
+
+### `catspeak_session_add_constant(session_id, name, value)`
+
+Inserts a new read-only global variable into the interface of this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| name | string | The name of the variable |
+| value | value | The value of the variable |
+
+***
+
+### `catspeak_session_add_function(session_id, name, script_id_or_method)`
+
+Inserts a new function into to the interface of this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| name | string | The name of the variable |
+| script_id_or_method | method | The function to include under this variable |
+
+***
+
+### `catspeak_session_create_process(session_id, script_id_or_method)`
+
+Spawns a new process from this session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to spawn a process for |
+| script_id_or_method | method | The ID of the script to call upon completing the process |
+
+***
+
+### `catspeak_session_create_process_eager(session_id)`
+
+Spawns a new process from this session which is evaluated immediately.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to spawn a process for |
