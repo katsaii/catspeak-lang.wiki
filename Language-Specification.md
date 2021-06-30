@@ -1,30 +1,92 @@
 Catspeak is a simple imperative programming language with a syntax inspired by scripting languages like Lisp and Bash.
 
+# Automatic Semicolon Insertion
+
+Catspeak uses semicolons or commas to separate statements, array members, and struct members. However, because of automatic semicolon insertion, these are not always required; any place where a semi-colon is required, a newline or comma could be used instead.
+
+# Comments
+
+Comments in Catspeak use two dashes:
+
+```text
+-- hello this is a comment
+```
+
+There are no multi-line comments.
+
 # Expressions
 
-Expressions evaluate and may consist of:
+Expressions evaluate to a result and are used to compute basic operations. Most expressions resemble those found in GML: there are variable expressions, strings, numbers, arrays, structs, and hexadecimal literals. In addition to this, there are also binary literals. Binary literals must be preceded the `0b` prefix; for example, `0b0110` is the binary literal for the number 6.
 
- - String and integer literals
- - Array and struct literals
- - Array and struct access
- - Function calls
- - Operations
+The following snippet shows a simple expression that performs an arithmetic calculation:
 
-## Literals
+```text
+(1 + -8) * 12.5 / 0b0110
+```
 
-TODO
+However, there are a few significant differences between Catspeak and GML. The following sections outline these differences.
 
-## Array and Struct Access
+## Variables
 
-TODO
+There is one slight difference between variables in Catspeak and GML: variables are allowed to use apostrophes as a valid identifier. This makes it possible to have variables such as `x'` or `isn't`. This is mainly useful in situations where variables may share the same name.
+
+Additionally, identifiers can include spaces if they are wrapped in backticks <code>`</code>. This is called an identifier literal:
+```text
+`this is an identifier with spaces!`
+```
+
+## Arrays
+
+Arrays in Catspeak can be written in the usual GML way (i.e. `[1, 2, 3]`), or they can be separated by newline characters or semicolons:
+
+```text
+[1; 2; 3]
+```
+or
+```text
+[
+  1
+  2
+  3
+]
+```
+
+Additionally, the indexing operator is different from GML. In GML, the `[@` operator is used to index into an array (i.e. `a[@ i]`), but Catspeak uses a dot followed by the square brackets:
+```text
+a.[i]
+```
+
+This syntax also extends to ds_lists if `a` is a list instead of an array.
+
+## Structs
+
+Structs in Catspeak are slightly different from GML, allowing for expressions to be used as the keys:
+```text
+{
+  (1 * 2) : 3
+  ("hello" + "world") : true
+}
+```
+
+As a result, the struct `{ x : 3 }` is not the same as it is in GML: in Catspeak a dot `.` must be used before the identifier. Therefore `{ x : 3 }` becomes `{ .x : 3 }` in Catspeak.
+
+Additionally, the indexing operator is different from GML. In GML, the `[$` operator is used to index into a struct (i.e. `s[$ key]`), but Catspeak uses a dot followed by curly brackets:
+```text
+a.{i}
+```
+
+This syntax also extends to ds_maps if `a` is a map instead of a struct.
 
 ## Function Call Syntax
 
-TODO
+Function calls in Catspeak do not use parenthesis; they are just juxtaposed expressions. For example, the GML function call `mean(1 + 3, 12, -9)` becomes the following expression in Catspeak:
+```text
+mean (1 + 3) 12 (-9)
+```
 
 ## Operators
 
-TODO
+Operators follow the same precedence rules as GML. Custom operators can be user-defined and called just like functions.
 
 # Statements
 
