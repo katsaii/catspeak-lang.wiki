@@ -10,6 +10,8 @@ Updates the catspeak manager if there is time remaining in the current frame.
 |:--- |:--- |:--- |
 | frame_time    | real | The time (in microseconds) when the current frame started |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_set_error_script(script_id_or_method)`
@@ -19,6 +21,8 @@ Sets the error handler for Catspeak errors.
 | Name | Type | Description |
 |:--- |:--- |:--- |
 | script_id_or_method | method | The ID of the script to call upon encountering an error |
+
+**Returns:** N/A
 
 ***
 
@@ -30,6 +34,8 @@ Sets the maximum number of iterations a Catspeak process can perform before bein
 |:--- |:--- |:--- |
 | iteration_count | real | The number of maximum number of iterations to perform. Use `-1` for unlimited |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_set_frame_allocation(amount)`
@@ -39,6 +45,8 @@ Sets the maximum percentage of a game frame to spend processing.
 | Name | Type | Description |
 |:--- |:--- |:--- |
 | amount | real | The percentage in the range 0-1 (0.5 = 50%) |
+
+**Returns:** N/A
 
 ***
 
@@ -50,11 +58,15 @@ Sets the threshold (as a percentage) for processing in the current frame. Proces
 |:--- |:--- |:--- |
 | amount | real | The percentage in the range 0-1 (0.5 = 50%) |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_create()`
 
 Creates a new Catspeak session and returns its ID.
+
+**Returns:** real
 
 ***
 
@@ -65,6 +77,8 @@ Destroys an existing catspeak session.
 | Name | Type | Description |
 |:--- |:--- |:--- |
 | session_id | real | The ID of the session to destroy |
+
+**Returns:** N/A
 
 ***
 
@@ -77,6 +91,8 @@ Destroys an existing catspeak session.
 | session_id | real | The ID of the session to update |
 | src | string | The source code to compile and evaluate |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_enable_global_access(session_id, enable)`
@@ -87,6 +103,8 @@ Enables access to global variables for this session.
 |:--- |:--- |:--- |
 | session_id | real | The ID of the session to update |
 | enable | bool | Whether to enable this option |
+
+**Returns:** N/A
 
 ***
 
@@ -99,6 +117,8 @@ Enables access to instance variables for this session.
 | session_id | real | The ID of the session to update |
 | enable | bool | Whether to enable this option |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_enable_implicit_return(session_id, enable)`
@@ -110,6 +130,8 @@ Enables implicit returns for this session.
 | session_id | real | The ID of the session to update |
 | enable | bool | Whether to enable this option |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_enable_shared_workspace(session_id, enable)`
@@ -120,6 +142,8 @@ Makes all processes of this session use the same workspace.
 |:--- |:--- |:--- |
 | session_id | real | The ID of the session to update |
 | enable | bool | Whether to enable this option |
+
+**Returns:** N/A
 
 ***
 
@@ -133,6 +157,8 @@ Inserts a new read-only global variable into the interface of this session.
 | name | string | The name of the variable |
 | value | value | The value of the variable |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_add_function(session_id, name, script_id_or_method)`
@@ -145,6 +171,8 @@ Inserts a new function into to the interface of this session.
 | name | string | The name of the variable |
 | script_id_or_method | method | The function to include under this variable |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_create_process(session_id, script_id_or_method)`
@@ -156,12 +184,16 @@ Spawns a new process from this session.
 | session_id | real | The ID of the session to spawn a process for |
 | script_id_or_method | method | The ID of the script to call upon completing the process |
 
+**Returns:** N/A
+
 ***
 
 ### `catspeak_session_create_process_eager(session_id)`
 
-Spawns a new process from this session which is evaluated immediately.
+Spawns a new process from this session which is evaluated immediately. The result of the process is then returned by the function.
 
 | Name | Type | Description |
 |:--- |:--- |:--- |
 | session_id | real | The ID of the session to spawn a process for |
+
+**Returns:** value
