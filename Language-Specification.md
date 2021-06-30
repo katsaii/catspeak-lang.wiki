@@ -37,6 +37,8 @@ can be simplified to
 1 * : 1 + 1 * : 1 + 1
 ```
 
+This syntax gets used often for struct literals, print statements, and return statements.
+
 ## Variables
 
 There is one slight difference between variables in Catspeak and GML: variables are allowed to use apostrophes as a valid identifier. This makes it possible to have variables such as `x'` or `isn't`. This is mainly useful in situations where variables may share the same name.
@@ -144,7 +146,8 @@ if (a > b) {
   -- a is greater than b
 } else {
   -- a is not greater than b
-}```
+}
+```
 
 ## Loops
 
@@ -153,6 +156,16 @@ Catspeak only has one type of loop: the while-loop. While-loops resemble if stat
 while (a > b) {
   a = a - 1
 }
+```
+
+Additionally, `break` and `continue` can be used to break out of a loop or to continue to the next step. Unlike GML, an argument can be passed to `break` and `continue` to break out of multiple deeply nested loops. For example, to break out of two loops, `break 2` can be used:
+```text
+while true {
+  while true {
+    break 2
+  }
+}
+-- I'm outta here!
 ```
 
 ## Print Statements
