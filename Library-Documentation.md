@@ -2,13 +2,17 @@ This page features on-line documentation for all public Catspeak functions.
 
 ***
 
-### `catspeak_update(frame_start)`
+### `catspeak_start_frame()`
 
-Updates the catspeak manager if there is time remaining in the current frame.
+Updates the time limit for updating Catspeak processes.
 
-| Name | Type | Description |
-|:--- |:--- |:--- |
-| frame_time    | real | The time (in microseconds) when the current frame started |
+**Returns:** N/A
+
+***
+
+### `catspeak_update()`
+
+Updates the catspeak manager if there is time remaining in the current frame. The start of the frame is determined by the instant when `catspeak_start_frame` is called.
 
 **Returns:** N/A
 
