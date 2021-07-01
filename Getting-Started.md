@@ -4,10 +4,35 @@ The [releases](https://github.com/NuxiiGit/catspeak/releases) page offers a loca
 
 # Setting Up
 
-In order for Catspeak to run processes, the both the `catspeak_start_frame` and `catspeak_update` functions must be called. It is recommended that `catspeak_start_frame` is included in the begin step event of a persistent controller object, in order to best estimate the start time of the current frame. Next, the `catspeak_update` function can be called in the end step evemt, in order to update active processes with any remaining frame time.
+In order for Catspeak to run processes, both the `catspeak_start_frame` and `catspeak_update` functions must be called. It is recommended that `catspeak_start_frame` is included in the begin step event of a persistent controller object, in order to best estimate the start time of the current frame. Next, the `catspeak_update` function can be called in the end step evemt, in order to update active processes with any remaining frame time.
 
 An example `obj_catspeak` controller is included in the installation. Feel free to use this or add your own.
 
 # Minimum Working Example
 
-TODO
+The following example shows how to create a Catspeak session, and hence a process that is executed by the Catspeak Virtual Machine:
+
+```
+// configure global Catspeak options
+catspeak_set_frame_allocation(0.5); // compute for 50% of the frame if possible
+catspeak_set_frame_threshold(0.75); // do not surpass 75% of the current frame
+
+// create a new Catspeak session
+var session = catspeak_session_create();
+
+// set the source code of this Catspeak session
+catspeak_session_set_source(session, @'
+    countdown = 15000
+    while countdown {
+        if (countdown % 5000 == 0) {
+            print countdown
+        }
+        countdown = countdown - 1
+    }
+');
+
+// spawn a new process for this session
+catspeak_session_create_process(session, function(_) {
+    show_message("countdown complete!");
+});
+```
