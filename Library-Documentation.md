@@ -201,3 +201,23 @@ Spawns a new process from this session which is evaluated immediately. The resul
 | session_id | real | The ID of the session to spawn a process for |
 
 **Returns:** value
+
+***
+
+### `catspeak_ext_json_session_create()`
+
+Creates a new Catspeak session for parsing JSON objects.
+
+**Returns:** real
+
+***
+
+### `catspeak_ext_json_parse(src)`
+
+Eagerly parses a JSON string and returns its contents.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| src | string | The source code to compile and evaluate |
+
+**Returns:** value
