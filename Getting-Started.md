@@ -4,7 +4,9 @@ The [releases](https://github.com/NuxiiGit/catspeak/releases) page offers a loca
 
 # Setting Up
 
-TODO
+In order for Catspeak to run processes, the both the `catspeak_start_frame` and `catspeak_update` functions must be called. It is recommended that `catspeak_start_frame` is included in the begin step event of a persistent controller object, in order to best estimate the start time of the current frame. Next, the `catspeak_update` function can be called in the end step evemt, in order to update active processes with any remaining frame time.
+
+An example `obj_catspeak` controller is included in the installation. Feel free to use this or add your own.
 
 # Minimum Working Example
 
