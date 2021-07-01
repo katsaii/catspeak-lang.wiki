@@ -221,3 +221,276 @@ Eagerly parses a JSON string and returns its contents.
 | src | string | The source code to compile and evaluate |
 
 **Returns:** value
+
+***
+
+### `catspeak_ext_session_add_gml_instances(session_id, [mode])`
+
+Applies the instances interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_physics(session_id, [mode])`
+
+Applies the physics interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_pointers(session_id, [mode])`
+
+Applies the pointers interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_game(session_id, [mode])`
+
+Applies the game interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_introspection(session_id, [mode])`
+
+Applies the introspection interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_assets(session_id, [mode])`
+
+Applies the assets interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_maths(session_id, [mode])`
+
+Applies the maths interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_animation(session_id, [mode])`
+
+Applies the animation interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_collections(session_id, [mode])`
+
+Applies the collections interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_random(session_id, [mode])`
+
+Applies the random interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_strings(session_id, [mode])`
+
+Applies the strings interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_scripts(session_id, [mode])`
+
+Applies the scripts interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_input(session_id, [mode])`
+
+Applies the input interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_audio(session_id, [mode])`
+
+Applies the audio interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_graphics(session_id, [mode])`
+
+Applies the graphics interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_layers(session_id, [mode])`
+
+Applies the layers interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_display(session_id, [mode])`
+
+Applies the display interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_debug(session_id, [mode])`
+
+Applies the debug interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_files(session_id, [mode])`
+
+Applies the files interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_particles(session_id, [mode])`
+
+Applies the particles interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
+
+***
+
+### `catspeak_ext_session_add_gml_device(session_id, [mode])`
+
+Applies the device interface to this Catspeak session.
+
+| Name | Type | Description |
+|:--- |:--- |:--- |
+| session_id | real | The ID of the session to update |
+| mode (optional) | real | The type of GML resource to include (one of `CATSPEAK_EXT_GML_FUNCTIONS` or `CATSPEAK_EXT_GML_CONSTANTS`) |
+
+**Returns:** N/A
