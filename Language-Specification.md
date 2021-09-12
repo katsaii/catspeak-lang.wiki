@@ -103,11 +103,12 @@ Operators follow the same precedence rules as GML. Custom operators can be user-
 
 # Statements
 
-There are 7 kinds of statements in Catspeak:
+There are 8 kinds of statements in Catspeak:
 
  - Assignment statements
  - Conditional statements
- - Conditional loops
+ - While loops
+ - For loops
  - Break statements
  - Continue statements
  - Print statements
@@ -149,9 +150,9 @@ if (a > b) {
 }
 ```
 
-## Loops
+## While Loops
 
-Catspeak only has one type of loop: the while-loop. While-loops resemble if statements, except they start with the `while` keyword:
+One type of loop in Catspeak is the while-loop. While-loops resemble if statements, except they start with the `while` keyword:
 ```text
 while (a > b) {
   a = a - 1
@@ -167,6 +168,36 @@ while true {
 }
 -- I'm outta here!
 ```
+
+## For Loops
+
+The second type of loop in Catspeak is the for-loop. This loop makes iterating over arrays and structs far simpler compared to while-loops. The following example shows how to iterate over the values of an array and its indices:
+```
+array = ["Hello!", "What's up", "Kat"]
+for array.[idx] = value {
+  message = idx ++ " " ++ value
+  print message -- 0 Hello!
+                -- 1 What's up
+                -- 2 Kat
+}
+```
+The `idx` variable stores the index of the array element stored in `value`. If you only care about the index or the value, you can use the special variable name `_`, signifying you do not care about the parameter:
+```
+-- iterate over values of the array
+for array.[_] = value {
+  print value -- Hello!
+              -- What's up
+              -- Kat
+}
+
+-- iterate over indexes of the array
+for array.[idx] = _ {
+  print idx -- 0
+            -- 1
+            -- 2
+}
+```
+The `_` is useful because it just discards the value assigned to it instead of performing a variable look-up.
 
 ## Print Statements
 
