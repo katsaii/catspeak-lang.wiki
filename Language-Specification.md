@@ -101,6 +101,10 @@ mean (1 + 3) 12 (-9)
 
 Operators follow the same precedence rules as GML. Custom operators can be user-defined and called just like functions. The precedence of these custom operators is determined by its first character; for instance, an operator `>>=` will have the same precedence as the `>` operator.
 
+## Functions
+
+TODO
+
 # Statements
 
 There are 8 kinds of statements in Catspeak:
