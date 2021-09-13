@@ -103,7 +103,41 @@ Operators follow the same precedence rules as GML. Custom operators can be user-
 
 ## Functions
 
-TODO
+Catspeak lets you define new functions using the `fun` keyword followed by a block of code to execute. These definitions are expressions, just like arrays and structs, so they come after the equals sign:
+```
+say_hello = fun {
+  print "Hello!"
+}
+```
+Functions defined this way will be executed over multiple frames if possible. To create a function that accepts arguments, the `arg` keyword can be used. This special `arg` variable stores the array of arguments that was passed to the Catspeak function:
+```
+add_numbers = fun {
+  return : arg.[0] + arg.[1]
+}
+```
+
+Using the `arg`ument array, variadic functions can be defined, such as calculating the mean of values:
+```
+mean = fun {
+  count = 0
+  for arg.[_] = n {
+    count = count + n
+  }
+  return : count / get_length arg
+}
+print : mean 10 15 30 -- 18.3
+```
+
+## Eager Functions
+
+Unfortunately normal functions in Catspeak cannot easily be executed in GML due to how Catspeak programs are executed over multiple steps. To export a Catspeak function to GML, you need to mark the function as `eager` to make sure it executes completely in a single step. This makes it possible for GML code to run Catspeak functions as though they were normal GML functions. The following example creates a simple eager function and returns its reference so it can be used by GML code:
+```
+scream_hello = eager fun {
+  print "HI HELLO!!!!! WTF"
+}
+
+return scream_hello
+```
 
 # Statements
 
