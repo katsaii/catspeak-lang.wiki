@@ -109,21 +109,22 @@ say_hello = fun {
   print "Hello!"
 }
 ```
-Functions defined this way will be executed over multiple frames if possible. To create a function that accepts arguments, the `arg` keyword can be used. This special `arg` variable stores the array of arguments that was passed to the Catspeak function:
+Functions defined this way will be executed over multiple frames if possible.
+
+To create a function that accepts arguments, simply include the names of the arguments after the `fun` keyword:
 ```
-add_numbers = fun {
-  return : arg.[0] + arg.[1]
+add_numbers = fun a b {
+  return : a + b
 }
 ```
-
-Using the `arg`ument array, variadic functions can be defined, such as calculating the mean of values:
+Alternatively, the `arg` keyword can be used. This special `arg` variable stores the array of arguments that was passed to the Catspeak function. Using the `arg`ument array, variadic functions can be defined, such as calculating the mean of values:
 ```
 mean = fun {
   count = 0
   for arg.[_] = n {
     count = count + n
   }
-  return : count / get_length arg
+  return : count / length arg
 }
 print : mean 10 15 30 -- 18.3
 ```
