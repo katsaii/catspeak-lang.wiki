@@ -192,7 +192,7 @@ Spawns a new process from this session.
 
 ***
 
-### `catspeak_session_create_process_eager(session_id)`
+### `catspeak_session_create_process_greedy(session_id)`
 
 Spawns a new process from this session which is evaluated immediately. The result of the process is then returned by the function.
 
