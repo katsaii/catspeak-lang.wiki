@@ -131,9 +131,9 @@ print : mean 10 15 30 -- 18.3
 
 ## Export Functions to GML
 
-Unfortunately normal functions in Catspeak cannot easily be executed in GML due to how Catspeak programs are executed over multiple steps. To export a Catspeak function to GML, you need to mark the function as `greedy` to make sure it executes completely in a single step. This makes it possible for GML code to run Catspeak functions as though they were normal GML functions. The following example creates a simple eager function and returns its reference so it can be used by GML code:
+Unfortunately normal functions in Catspeak cannot easily be executed in GML due to how Catspeak programs are executed over multiple steps. To export a Catspeak function to GML, you need to mark the function as `extern` to export the Catspeak code as a GML function. The following example creates a simple eager function and returns its reference so it can be used by GML code:
 ```
-scream_hello = greedy fun {
+scream_hello = extern fun {
   print "HI HELLO!!!!! WTF"
 }
 
