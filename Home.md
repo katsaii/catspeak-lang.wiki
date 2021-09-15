@@ -5,3 +5,4 @@ Included in this wiki are the following topics:
  - [Getting Started](./Getting-Started)
  - [Library Documentation](./Library-Documentation)
  - [Language Specification](./Language-Specification)
+ - [Language Standard Library](./Language-Standard-Library)
