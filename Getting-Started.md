@@ -14,7 +14,7 @@ An example `obj_catspeak` controller is included in the installation. Feel free 
 
 The following example shows how to create a Catspeak session, and hence a process that is executed by the Catspeak Virtual Machine:
 
-```
+```js
 // configure global Catspeak options
 catspeak_set_frame_allocation(0.5); // compute for 50% of the frame if possible
 catspeak_set_frame_threshold(0.75); // do not surpass 75% of the current frame
